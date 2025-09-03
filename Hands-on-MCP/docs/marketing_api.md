@@ -1,3 +1,6 @@
 # Marketing API
 
-Handles campaigns, ads, and promotions.
+```python
+def create_campaign(name, budget):
+    return {"campaign": name, "budget": budget, "status": "active"}
+```

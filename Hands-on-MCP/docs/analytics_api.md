@@ -1,3 +1,6 @@
 # Analytics API
 
-Provides insights into user behavior and trends.
+```python
+def track_event(event_name, user_id):
+    return {"event": event_name, "user_id": user_id, "status": "logged"}
+```

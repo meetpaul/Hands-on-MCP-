@@ -1,3 +1,6 @@
 # Shipping API
 
-Provides shipping rates, tracking, and delivery updates.
+```python
+def get_shipping_label(order_id):
+    return {"order_id": order_id, "carrier": "FedEx", "tracking_id": "FDX123456"}
+```

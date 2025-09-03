@@ -1,3 +1,6 @@
 # Notifications API
 
-Sends email, SMS, and push notifications.
+```python
+def send_email(to, subject, body):
+    return {"to": to, "subject": subject, "status": "sent"}
+```
